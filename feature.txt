@@ -1,2 +1,6 @@
 This is feature branch work
 Task 3 update in feature branch
+<<<<<<< HEAD
+=======
+feature rebase work
+>>>>>>> feature
